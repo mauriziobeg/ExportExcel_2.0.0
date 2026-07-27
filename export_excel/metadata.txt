@@ -1,0 +1,17 @@
+[general]
+name=Export Excel
+description=Export selected features from the active layer to an Excel (XLSX) file with custom field selection, ordering, and reusable presets.
+version=2.0.0
+qgisMinimumVersion=3.22 and later
+author=Maurizio Begani
+email=maurizio.begani.qgis@gmail.com
+about=This plugin allows exporting selected features to Excel with control over fields, order, aliases, and saved presets.
+icon=icon.png
+license=GNU General Public License v2.0 or later (GPL-2.0-or-later)
+
+homepage=https://github.com/mauriziobeg/ExportExcel
+repository=https://github.com/mauriziobeg/ExportExcel
+tracker=https://github.com/mauriziobeg/ExportExcel/issues
+
+category=Vector
+tags=export,excel,xlsx,attributes,selection,presets
